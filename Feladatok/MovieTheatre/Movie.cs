@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace MovieTheatre
 {
-    internal class Movie
+    public class Movie
     {
         public string Title { get; set; }
         public int Length { get; set; }
